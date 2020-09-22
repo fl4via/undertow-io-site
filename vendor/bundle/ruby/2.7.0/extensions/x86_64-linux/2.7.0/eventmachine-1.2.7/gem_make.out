@@ -1,0 +1,16 @@
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/eventmachine-1.2.7/ext/fastfilereader
+/home/fla/.rvm/rubies/ruby-2.7.1/bin/ruby -I /home/fla/.rvm/rubies/ruby-2.7.1/lib/ruby/2.7.0 -r ./siteconf20200506-9878-vje1xg.rb extconf.rb
+creating Makefile
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make "DESTDIR=" clean
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make "DESTDIR="
+compiling mapper.cpp
+compiling rubymain.cpp
+linking shared-object fastfilereaderext.so
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make "DESTDIR=" install
+/bin/install -c -m 0755 fastfilereaderext.so ./.gem.20200506-9878-1nj6wyj

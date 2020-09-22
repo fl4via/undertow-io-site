@@ -1,0 +1,17 @@
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/ruby-ll-2.1.2/ext/c
+/home/fla/.rvm/rubies/ruby-2.7.1/bin/ruby -I /home/fla/.rvm/rubies/ruby-2.7.1/lib/ruby/2.7.0 -r ./siteconf20200506-12222-kmlnds.rb extconf.rb
+creating Makefile
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/ruby-ll-2.1.2/ext/c
+make "DESTDIR=" clean
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/ruby-ll-2.1.2/ext/c
+make "DESTDIR="
+compiling driver.c
+compiling driver_config.c
+compiling libll.c
+linking shared-object libll.so
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/ruby-ll-2.1.2/ext/c
+make "DESTDIR=" install
+/bin/install -c -m 0755 libll.so ./.gem.20200506-12222-1jwjm59

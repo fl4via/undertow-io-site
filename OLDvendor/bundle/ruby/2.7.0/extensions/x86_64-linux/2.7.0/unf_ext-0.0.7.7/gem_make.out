@@ -1,0 +1,16 @@
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/unf_ext-0.0.7.7/ext/unf_ext
+/home/fla/.rvm/rubies/ruby-2.7.1/bin/ruby -I /home/fla/.rvm/rubies/ruby-2.7.1/lib/ruby/2.7.0 -r ./siteconf20200505-21502-ego2ms.rb extconf.rb
+checking for -lstdc++... yes
+creating Makefile
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/unf_ext-0.0.7.7/ext/unf_ext
+make "DESTDIR=" clean
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/unf_ext-0.0.7.7/ext/unf_ext
+make "DESTDIR="
+compiling unf.cc
+linking shared-object unf_ext.so
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/unf_ext-0.0.7.7/ext/unf_ext
+make "DESTDIR=" install
+/bin/install -c -m 0755 unf_ext.so ./.gem.20200505-21502-1gbee9s

@@ -21,10 +21,10 @@ Undertow is the default web server in Wildfly, so usage is as simple as deployin
 Maven
 ~~~~~
 
-If you want to embed Undertow then you will most likely want to use Maven. There are currently three version branches
+If you want to embed Undertow then you will most likely want to use Maven. There are currently two version branches
 for Undertow:
 
-2.0::
+2.1::
     The current stable Servlet 4.0 branch, requires JDK8 or above
 
 1.4::
@@ -40,19 +40,19 @@ In order to use Undertow you need to add the following artifacts to your pom:
 <dependency>
     <groupId>io.undertow</groupId>
     <artifactId>undertow-core</artifactId>
-    <version>2.0.1.Final</version>
+    <version>2.1.0.Final</version>
 </dependency>
 
 <dependency>
     <groupId>io.undertow</groupId>
     <artifactId>undertow-servlet</artifactId>
-    <version>2.0.1.Final</version>
+    <version>2.1.0.Final</version>
 </dependency>
 
 <dependency>
     <groupId>io.undertow</groupId>
     <artifactId>undertow-websockets-jsr</artifactId>
-    <version>2.0.1.Final</version>
+    <version>2.1.0.Final</version>
 </dependency>
 ----
 

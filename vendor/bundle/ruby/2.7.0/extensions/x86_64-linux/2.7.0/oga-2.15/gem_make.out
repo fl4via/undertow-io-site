@@ -1,0 +1,16 @@
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/oga-2.15/ext/c
+/home/fla/.rvm/rubies/ruby-2.7.1/bin/ruby -I /home/fla/.rvm/rubies/ruby-2.7.1/lib/ruby/2.7.0 -r ./siteconf20200506-9878-h0f62z.rb extconf.rb
+creating Makefile
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/oga-2.15/ext/c
+make "DESTDIR=" clean
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/oga-2.15/ext/c
+make "DESTDIR="
+compiling lexer.c
+compiling liboga.c
+linking shared-object liboga.so
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/2.7.0/gems/oga-2.15/ext/c
+make "DESTDIR=" install
+/bin/install -c -m 0755 liboga.so ./.gem.20200506-9878-1qyvbpn

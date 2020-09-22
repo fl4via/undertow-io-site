@@ -1,6 +1,7 @@
 io.undertow
 io.undertow.annotationprocessor
 io.undertow.attribute
+io.undertow.benchmarks
 io.undertow.channels
 io.undertow.client
 io.undertow.client.ajp
@@ -20,6 +21,7 @@ io.undertow.examples.servlet
 io.undertow.examples.sessionhandling
 io.undertow.examples.sse
 io.undertow.examples.websockets
+io.undertow.examples.websockets_extension
 io.undertow.io
 io.undertow.predicate
 io.undertow.protocols.ajp

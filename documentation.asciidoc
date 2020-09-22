@@ -13,6 +13,19 @@ Stuart Douglas
 Documentation
 -------------
 
+2.1.0
+~~~~~
+
+
+link:undertow-docs/undertow-docs-2.1.0/index.html[Online version]
+
+link:undertow-docs/undertow-docs-2.1.0.zip[Offline Zip]
+
+link:javadoc/2.1.x/index.html[Online Javadoc]
+
+link:javadoc/2.1.x/undertow-2.1.x-javadoc.jar[Download Javadoc]
+
+
 2.0.0
 ~~~~~
 
