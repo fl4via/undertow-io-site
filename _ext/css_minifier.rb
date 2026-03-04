@@ -1,4 +1,4 @@
-require 'cssminify'
+require 'cssminify2'
 
 ##
 #
@@ -6,7 +6,7 @@ require 'cssminify'
 # If configured in project pipeline and site.yml, it will compress CSS files.
 #
 # Required installed gems:
-# - cssminify
+# - cssminify2
 #
 # Configuration:
 #

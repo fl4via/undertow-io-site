@@ -1,0 +1,22 @@
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/3.1.0/gems/ruby-ll-2.1.2/ext/c
+/usr/bin/ruby -I /usr/share/rubygems -r ./siteconf20221017-1278371-3bzzdq.rb extconf.rb
+creating Makefile
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/3.1.0/gems/ruby-ll-2.1.2/ext/c
+make DESTDIR\= clean
+rm -f 
+rm -fr libll.so false *.o  *.bak mkmf.log .*.time
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/3.1.0/gems/ruby-ll-2.1.2/ext/c
+make DESTDIR\=
+gcc -I. -I/usr/include -I/usr/include/ruby/backward -I/usr/include -I.   -fPIC -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -fPIC -pedantic -m64 -o driver.o -c driver.c
+gcc -I. -I/usr/include -I/usr/include/ruby/backward -I/usr/include -I.   -fPIC -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -fPIC -pedantic -m64 -o driver_config.o -c driver_config.c
+gcc -I. -I/usr/include -I/usr/include/ruby/backward -I/usr/include -I.   -fPIC -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -fPIC -pedantic -m64 -o libll.o -c libll.c
+rm -f libll.so
+gcc -shared -o libll.so driver.o driver_config.o libll.o -L. -L/usr/lib64 -L. -Wl,-z,relro -Wl,--as-needed  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1 -fstack-protector-strong -rdynamic -Wl,-export-dynamic -Wl,--no-as-needed -Wl,-z,relro -Wl,--as-needed  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1   -m64  -lruby  -lm  -lc
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/3.1.0/gems/ruby-ll-2.1.2/ext/c
+make DESTDIR\= install
+/usr/bin/mkdir -p . ./.gem.20221017-1278371-h4zpx4
+exit > .sitearchdir.time
+/usr/bin/install -c -m 0755 libll.so ./.gem.20221017-1278371-h4zpx4

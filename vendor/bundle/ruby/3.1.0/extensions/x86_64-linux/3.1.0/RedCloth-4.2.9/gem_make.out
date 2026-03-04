@@ -1,0 +1,54 @@
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/3.1.0/gems/RedCloth-4.2.9/ext/redcloth_scan
+/usr/bin/ruby -I /usr/share/rubygems -r ./siteconf20221017-1278371-asju4l.rb extconf.rb
+checking for main() in -lc... yes
+creating Makefile
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/3.1.0/gems/RedCloth-4.2.9/ext/redcloth_scan
+make DESTDIR\= clean
+rm -f 
+rm -fr redcloth_scan.so false *.o  *.bak mkmf.log .*.time
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/3.1.0/gems/RedCloth-4.2.9/ext/redcloth_scan
+make DESTDIR\=
+gcc -I. -I/usr/include -I/usr/include/ruby/backward -I/usr/include -I.   -fPIC -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -fPIC -O0 -Wall  -m64 -o redcloth_attributes.o -c redcloth_attributes.c
+In file included from /usr/include/bits/libc-header-start.h:33,
+                 from /usr/include/stdio.h:27,
+                 from /usr/include/ruby/defines.h:16,
+                 from /usr/include/ruby/ruby.h:25,
+                 from /usr/include/ruby.h:38,
+                 from ragel/redcloth_attributes.c.rl:7:
+/usr/include/features.h:412:4: warning: #warning _FORTIFY_SOURCE requires compiling with optimization (-O) [-Wcpp]
+  412 | #  warning _FORTIFY_SOURCE requires compiling with optimization (-O)
+      |    ^~~~~~~
+ragel/redcloth_attributes.c.rl: In function ‘redcloth_attribute_parser’:
+ragel/redcloth_attributes.c.rl:27:11: warning: variable ‘act’ set but not used [-Wunused-but-set-variable]
+gcc -I. -I/usr/include -I/usr/include/ruby/backward -I/usr/include -I.   -fPIC -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -fPIC -O0 -Wall  -m64 -o redcloth_inline.o -c redcloth_inline.c
+In file included from /usr/include/bits/libc-header-start.h:33,
+                 from /usr/include/stdio.h:27,
+                 from /usr/include/ruby/defines.h:16,
+                 from /usr/include/ruby/ruby.h:25,
+                 from /usr/include/ruby.h:38,
+                 from ragel/redcloth_inline.c.rl:7:
+/usr/include/features.h:412:4: warning: #warning _FORTIFY_SOURCE requires compiling with optimization (-O) [-Wcpp]
+  412 | #  warning _FORTIFY_SOURCE requires compiling with optimization (-O)
+      |    ^~~~~~~
+ragel/redcloth_inline.c.rl: In function ‘red_block’:
+ragel/redcloth_inline.c.rl:100:9: warning: variable ‘attr_regs’ set but not used [-Wunused-but-set-variable]
+gcc -I. -I/usr/include -I/usr/include/ruby/backward -I/usr/include -I.   -fPIC -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -fPIC -O0 -Wall  -m64 -o redcloth_scan.o -c redcloth_scan.c
+In file included from /usr/include/bits/libc-header-start.h:33,
+                 from /usr/include/stdio.h:27,
+                 from /usr/include/ruby/defines.h:16,
+                 from /usr/include/ruby/ruby.h:25,
+                 from /usr/include/ruby.h:38,
+                 from ragel/redcloth_scan.c.rl:9:
+/usr/include/features.h:412:4: warning: #warning _FORTIFY_SOURCE requires compiling with optimization (-O) [-Wcpp]
+  412 | #  warning _FORTIFY_SOURCE requires compiling with optimization (-O)
+      |    ^~~~~~~
+rm -f redcloth_scan.so
+gcc -shared -o redcloth_scan.so redcloth_attributes.o redcloth_inline.o redcloth_scan.o -L. -L/usr/lib64 -L. -Wl,-z,relro -Wl,--as-needed  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1 -fstack-protector-strong -rdynamic -Wl,-export-dynamic -Wl,--no-as-needed -Wl,-z,relro -Wl,--as-needed  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1   -m64  -lruby -lc  -lm  -lc
+
+current directory: /home/fla/Development/projects/undertow-io-site/vendor/bundle/ruby/3.1.0/gems/RedCloth-4.2.9/ext/redcloth_scan
+make DESTDIR\= install
+/usr/bin/mkdir -p . ./.gem.20221017-1278371-peb6s0
+exit > .sitearchdir.time
+/usr/bin/install -c -m 0755 redcloth_scan.so ./.gem.20221017-1278371-peb6s0
